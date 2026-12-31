@@ -154,4 +154,4 @@ _국과수 부산과학수사연구소의 익사 부검 136례에서 장기별 �
 
 ---
 
-**법식물학 스터디** · ← [6주차 화분학과 포자](/posts/forensic-botany-06-forensic-palynology/)
+**법식물학 스터디** · ← [6주차 화분학과 포자](/posts/forensic-botany-06-forensic-palynology/) | [9주차 위 내용물 감정 I](/posts/forensic-botany-09-stomach-contents-principles/) →
