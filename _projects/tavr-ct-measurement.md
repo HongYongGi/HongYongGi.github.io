@@ -3,7 +3,7 @@ title: TAVR CT Measurement Pipeline
 order: 1
 summary: >-
   심장 CT 분할·랜드마크로부터 TAVR 계측 17종을 자동 산출하는 파이프라인 (cardiosim-ai 핵심 모듈).
-period: "2025.09 —"
+period: "2025.09 — 2027.01"
 role: 설계·개발
 stack:
   - nnUNetv2
